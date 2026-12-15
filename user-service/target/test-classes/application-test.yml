@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:usertest;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+clients:
+  labour-service:
+    base-url: http://localhost:1
+
+app:
+  cors:
+    allowed-origins: http://localhost:5173
