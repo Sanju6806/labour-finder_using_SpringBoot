@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/labourdb}
+    username: ${DB_USERNAME:labourfinder}
+    password: ${DB_PASSWORD:labourfinder}
+  h2:
+    console:
+      enabled: false
